@@ -90,5 +90,6 @@
 
 
 # Макет UI
-https://miro.com/welcomeonboard/dlJnQTdlUnlxem82WVNMY051aVlXSHhBVk9QcFI2KzRQL2t1Y21jL2RnekRIV2dNeHZMdCtyOWxra1QyaU9FMEgwR09ZbitEUURjeG5IVStyU2l6MkZKeEM4bWFIUStDZjVCTDJ4aWRHOFQ5WnB5Z1FGd1h3YTZDL0lRb1F0bmhNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=727116687500
-![Макет](https://github.com/moevm/adfmp1h25-quests/UI/Quests.jpg)
+https://miro.com/welcomeonboard/dlJnQTdlUnlxem82WVNMY051aVlXSHhBVk9QcFI2KzRQL2t1Y21jL2RnekRIV2dNeHZMdCtyOWxra1QyaU9FMEgwR09ZbitEUURjeG5IVStyU2l6MkZKeEM4bWFIUStDZjVCTDJ4aWRHOFQ5WnB5Z1FGd1h3YTZDL0lRb1F0bmhNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=727116687500  
+
+![Макет](https://github.com/moevm/adfmp1h25-quests/blob/main/UI/Quests.jpg)
